@@ -20,7 +20,7 @@ New here? **[Quickstart](skills/matej/xmmm1-skills-quickstart/SKILL.md)** — wh
 
 | upstream | license | skills |
 | --- | --- | --- |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | 42 |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | 43 |
 | [obra/superpowers](https://github.com/obra/superpowers) | MIT | 14 |
 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | 53 |
 | _authored_ | MIT; copied files per NOTICE | 4 |
@@ -88,6 +88,7 @@ New here? **[Quickstart](skills/matej/xmmm1-skills-quickstart/SKILL.md)** — wh
 | `offers` | coreyhaines31 | — | |
 | `onboarding` | coreyhaines31 | — | |
 | `paywalls` | coreyhaines31 | — | |
+| `perfect-docs` | mattpocock | — | |
 | `popups` | coreyhaines31 | — | |
 | `pr` | mattpocock | — | |
 | `pricing` | coreyhaines31 | — | |
