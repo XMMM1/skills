@@ -118,8 +118,8 @@
     "implement": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/implement",
-      "sha": "f3fc563",
-      "contentHash": "sha256:72f446ef5b35d3df73c21b574ba2ae50ab3d02fc5d4da44b80f27ce13e7dc18d",
+      "sha": "fe3b143",
+      "contentHash": "sha256:9b316af717eb586aaed7a8aaa015e80dbd2cbc912a682afc528e12a4d7c2a369",
       "status": "active"
     },
     "improve-codebase-architecture": {
@@ -646,8 +646,8 @@
     "marketing-council": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/marketing-council",
-      "sha": "9d6d7ce",
-      "contentHash": "sha256:0fbc5f54214ffdc97e2731bdf02d472f755411633699628b2e06c093af8db483",
+      "sha": "68882ca",
+      "contentHash": "sha256:6d7caf19bb0d00c2d9511f1215f0fbde02e88c7a9bbe79e0917930739b460e8e",
       "status": "active"
     },
     "marketing-ideas": {
@@ -814,8 +814,8 @@
     "conversion-tracking": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/conversion-tracking",
-      "sha": "9d6d7ce",
-      "contentHash": "sha256:99a44cde3e63c7a480b62b4ebaa3e80f3ba322b5dda5110bab0dc1c4a2420e3f",
+      "sha": "68882ca",
+      "contentHash": "sha256:8ed61e7947f632233cc07a61a52745afb45fd6ac69645520750e4867b1dab056",
       "status": "active"
     },
     "link-building": {
