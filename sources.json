@@ -83,8 +83,8 @@
     "code-review": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/code-review",
-      "sha": "a496f55",
-      "contentHash": "sha256:cd5bdf2afe1680d10150ae58abacbc32e7a11d034be76c7ef6fad58546ce85e3",
+      "sha": "e4d08bb",
+      "contentHash": "sha256:97bec01fdc3ca47088a30f50436c4e0f46f22b20d383882297b25776f00152fd",
       "status": "active"
     },
     "codebase-design": {
@@ -125,8 +125,8 @@
     "improve-codebase-architecture": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/improve-codebase-architecture",
-      "sha": "a496f55",
-      "contentHash": "sha256:8d02654da91dea62336b390b4c77031629840aec40d604aa6aa08e78df98d7ea",
+      "sha": "e4d08bb",
+      "contentHash": "sha256:1e7601a0182ba3c0d3c3f90dfbb8e628ef31d072e678af39e4da22e1e76f1343",
       "status": "active"
     },
     "prototype": {
@@ -154,8 +154,8 @@
     "setup-matt-pocock-skills": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/setup-matt-pocock-skills",
-      "sha": "adadb05",
-      "contentHash": "sha256:156c2792920835b56e8552357d4c2793172b8e92c985435b81d877f67302544d",
+      "sha": "e4d08bb",
+      "contentHash": "sha256:fb80ce8eec3e53f35ca575a7728c029405106e698a65e2d8d5ee15a594ac7a13",
       "status": "active"
     },
     "tdd": {
@@ -232,8 +232,8 @@
     "wizard": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/wizard",
-      "sha": "49dd158",
-      "contentHash": "sha256:8fd93e38124bf81ad439231ba8af833b462ca9719c62373c87f25b06f6be776e",
+      "sha": "e4d08bb",
+      "contentHash": "sha256:ae00d1425731abe68c73a56396bbc0c7d29cf32c00700fdbdc3573704b5792df",
       "status": "active"
     },
     "writing-beats": {
@@ -429,8 +429,8 @@
     "implement-spec": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/implement-spec",
-      "sha": "a496f55",
-      "contentHash": "sha256:c50119e1da19b7e62161d96e00bc1e39e661ac48e522ce4904c362bccc90e72e",
+      "sha": "e4d08bb",
+      "contentHash": "sha256:524da26a6f90900fc26bd5ef9c1c7c46924428d30130b02d986fea1a80a06b9a",
       "status": "active"
     },
     "retro": {
