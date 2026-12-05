@@ -76,8 +76,8 @@
     "ask-matt": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/ask-matt",
-      "sha": "f3fc563",
-      "contentHash": "sha256:70c59ebfe4f83b849b84ef5a4507bd29b45e8ec7a6b7fa1ed770d68d00334f0c",
+      "sha": "f72828b",
+      "contentHash": "sha256:55630fe41d3dd70cfe341042d17b8eab7d169b94062c02ca2c857f93523f7394",
       "status": "active"
     },
     "code-review": {
@@ -104,8 +104,8 @@
     "domain-modeling": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/domain-modeling",
-      "sha": "adadb05",
-      "contentHash": "sha256:5c110cae3a8fd6782598af80b9b9348256958343f0e7eb692a476a21cd61e9d3",
+      "sha": "f72828b",
+      "contentHash": "sha256:fd1f1e289ba7222efab2ba0ca75929021acc3fa403e81921bf3a0e97c436a6b8",
       "status": "active"
     },
     "grill-with-docs": {
@@ -118,8 +118,8 @@
     "implement": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/implement",
-      "sha": "fe3b143",
-      "contentHash": "sha256:9b316af717eb586aaed7a8aaa015e80dbd2cbc912a682afc528e12a4d7c2a369",
+      "sha": "f72828b",
+      "contentHash": "sha256:fb858d14eb401efac90f593d7be4b75d2735e9233b0f1f3656058ad645b44d30",
       "status": "active"
     },
     "improve-codebase-architecture": {
@@ -132,8 +132,8 @@
     "prototype": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/prototype",
-      "sha": "885e2ca",
-      "contentHash": "sha256:c4efd5e0f1c302b6225be83e8e42abdb05e13fde900484e4e2240e90b4e83eb6",
+      "sha": "f72828b",
+      "contentHash": "sha256:8ce8c3f363292b5dc45b03c5e9a2ae17ff63979e49998eecc755d3d7998f1ce2",
       "status": "active"
     },
     "research": {
@@ -154,8 +154,8 @@
     "setup-matt-pocock-skills": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/setup-matt-pocock-skills",
-      "sha": "e4d08bb",
-      "contentHash": "sha256:fb80ce8eec3e53f35ca575a7728c029405106e698a65e2d8d5ee15a594ac7a13",
+      "sha": "f72828b",
+      "contentHash": "sha256:1ed6c959cbb9fee406670acecefb8e306c379da7a6ce823c210cd18e6e28690a",
       "status": "active"
     },
     "tdd": {
@@ -189,8 +189,8 @@
     "wayfinder": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/wayfinder",
-      "sha": "a496f55",
-      "contentHash": "sha256:62a0ab7262d40119da048328a71aeadaeaa21a4049ee9268d14500921bb6e257",
+      "sha": "f72828b",
+      "contentHash": "sha256:7b8061b94727dc9bee27c754fc694ce3a704ad0d970bc61f7ad7d7d3df5273cb",
       "status": "active"
     },
     "batch-grill-me": {
@@ -295,15 +295,15 @@
     "grilling": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/productivity/grilling",
-      "sha": "a496f55",
-      "contentHash": "sha256:27f71f106a7062691b2982d4f847304a62930ebed8b50734f4d4fd498d60afa8",
+      "sha": "f72828b",
+      "contentHash": "sha256:6a8e87b2fae55583ddf66d5153d7e8459242b2b50cfc333a16ed2e5eff655956",
       "status": "active"
     },
     "handoff": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/productivity/handoff",
-      "sha": "4c8c36b",
-      "contentHash": "sha256:77c2607c751b7c522e0208ab113ba4949f8267610d6061323c7ccd3ace21d7da",
+      "sha": "f72828b",
+      "contentHash": "sha256:c1411f89bcc5e9dc8762f8409e4b8f93353be13efe78253d236de7e79a61694e",
       "status": "active"
     },
     "teach": {
@@ -429,15 +429,15 @@
     "implement-spec": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/implement-spec",
-      "sha": "e4d08bb",
-      "contentHash": "sha256:524da26a6f90900fc26bd5ef9c1c7c46924428d30130b02d986fea1a80a06b9a",
+      "sha": "f72828b",
+      "contentHash": "sha256:5824144d7f58f92d9b981d717bb5186def9c7bbbf2962ef028384c6f1fe3b596",
       "status": "active"
     },
     "retro": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/retro",
-      "sha": "959a8e9",
-      "contentHash": "sha256:09c4f9fe72fc5bc8e486a2bbb32dd785ca6264c56a53dd1bf9a334af72586efd",
+      "sha": "f72828b",
+      "contentHash": "sha256:8453fe3cad96ed9bc4914273060fb12bd8e5cce8b186db598a5d73c4271f1e30",
       "status": "active"
     },
     "pr": {
@@ -597,15 +597,15 @@
     "emails": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/emails",
-      "sha": "5b2b400",
-      "contentHash": "sha256:6ba07b3b19cf93eeec599f5363ec3905cce51d2a75c3f78ad923eccefa5f55d7",
+      "sha": "7f27586",
+      "contentHash": "sha256:8ad65d3310ea9ddf584188d16b56c0e310f9a99699150711dad85b11c17cdcee",
       "status": "active"
     },
     "events": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/events",
-      "sha": "9d6d7ce",
-      "contentHash": "sha256:29650bf2dc87ccbee92de5349488c2cb7c7cf415a4718f8cf876dfe23c04f906",
+      "sha": "7f27586",
+      "contentHash": "sha256:d0b7f5040950016973a784acc23a05d65ca47405a68fb59acbb62b477fdaade1",
       "status": "active"
     },
     "free-tools": {
@@ -751,8 +751,8 @@
     "revops": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/revops",
-      "sha": "9d6d7ce",
-      "contentHash": "sha256:5569cfbbd710419e1bf558a80dd90d54174726fc62d17c79feeff06cd000bf0c",
+      "sha": "7f27586",
+      "contentHash": "sha256:18bb91f5346a0d0ad0ce24cba062b66886f7528183d33c29189caba171176fc7",
       "status": "active"
     },
     "sales-enablement": {
