@@ -154,8 +154,8 @@
     "setup-matt-pocock-skills": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/setup-matt-pocock-skills",
-      "sha": "f72828b",
-      "contentHash": "sha256:1ed6c959cbb9fee406670acecefb8e306c379da7a6ce823c210cd18e6e28690a",
+      "sha": "b2fb441",
+      "contentHash": "sha256:d28f5994f80e129dfca644f27ba07bf02306a43c052fd5346d396b0951cae2fb",
       "status": "active"
     },
     "tdd": {
@@ -218,8 +218,8 @@
     "setup-ts-deep-modules": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/in-progress/setup-ts-deep-modules",
-      "sha": "885e2ca",
-      "contentHash": "sha256:f5e00a15b6051b0b875a3eb90f398184894e2039d871b31972ec45b039ecdaac",
+      "sha": "b2fb441",
+      "contentHash": "sha256:5b95e95e85072997a5b1eee31ae0228488eaac1727562bc450ef1f7426c53f9a",
       "status": "active"
     },
     "to-questionnaire": {
@@ -309,8 +309,8 @@
     "teach": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/productivity/teach",
-      "sha": "f3fc563",
-      "contentHash": "sha256:9aaf696786348313963552e446415c67fdd8129276b61f02be6dcedb208cd381",
+      "sha": "b2fb441",
+      "contentHash": "sha256:713e4b903a8445cecff20e2efa9dde3ebe437743251722e3915a7ed7f8889d8f",
       "status": "active"
     },
     "writing-great-skills": {
@@ -478,22 +478,22 @@
     "ads": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/ads",
-      "sha": "5b2b400",
-      "contentHash": "sha256:cbad0865b34ed4983007587f42f4493ccd8672962dfcf3dd2f2ba3db7d68e5b4",
+      "sha": "b985a4d",
+      "contentHash": "sha256:86706d38c940fcd4e00afbe63110ce9fd1e59f93d2ea2c6e8194289af376ed98",
       "status": "active"
     },
     "ai-seo": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/ai-seo",
-      "sha": "5b2b400",
-      "contentHash": "sha256:b7f4b0ccb1127415fc81c9e60a03f6a7bee76d1cbfb41faf00e2c6a82756289b",
+      "sha": "b985a4d",
+      "contentHash": "sha256:6161ff2154bbfa57000ce3c4f844483f777fce0dd3743aae99e1c65f32cf964f",
       "status": "active"
     },
     "analytics": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/analytics",
-      "sha": "5b2b400",
-      "contentHash": "sha256:872544c7ba25bf7e755a728bdae680b1caaa197dabff2a5cb7083cfbe31dd8a3",
+      "sha": "b985a4d",
+      "contentHash": "sha256:badb09d8be2d9cad6443e7337814d5cf6f35fcd34ded5041f3728dce89ce3023",
       "status": "active"
     },
     "aso": {
@@ -506,8 +506,8 @@
     "attribution": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/attribution",
-      "sha": "5b2b400",
-      "contentHash": "sha256:39bc55d79d19691fb1865e3b839692fb1e832aad5b709787a40911c073cdbf88",
+      "sha": "b985a4d",
+      "contentHash": "sha256:b55b9e01b8e50aaeb7d24f8d6b5486523646d43987ee51d115dd4687ac7e3d6c",
       "status": "active"
     },
     "churn-prevention": {
@@ -527,8 +527,8 @@
     "cold-email": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/cold-email",
-      "sha": "5b2b400",
-      "contentHash": "sha256:cc331570bc7ad175cfae9cab75f1992452c4680e449ffd129186bc1e7998eaec",
+      "sha": "b985a4d",
+      "contentHash": "sha256:d5ffa4d1fb1c2ad7e07ea3da2ffb7b13141a4709447eceb1253ed1d1387c4d3f",
       "status": "active"
     },
     "community-marketing": {
@@ -597,8 +597,8 @@
     "emails": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/emails",
-      "sha": "7f27586",
-      "contentHash": "sha256:8ad65d3310ea9ddf584188d16b56c0e310f9a99699150711dad85b11c17cdcee",
+      "sha": "b985a4d",
+      "contentHash": "sha256:f48a007bc797f1c9861d7ec99e5e79f4537cee91ab0c3b9bc1fc871f4ff30424",
       "status": "active"
     },
     "events": {
@@ -632,8 +632,8 @@
     "launch": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/launch",
-      "sha": "5b2b400",
-      "contentHash": "sha256:5dd666861dd2a81ae298300a3e53ad4db92801b54098f8b03c24a11f08b9e692",
+      "sha": "b985a4d",
+      "contentHash": "sha256:2c858bea71848cf457a8d2b0a20c1f00443d32942483d344dabc92d1d81f1798",
       "status": "active"
     },
     "lead-magnets": {
@@ -688,8 +688,8 @@
     "onboarding": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/onboarding",
-      "sha": "9d6d7ce",
-      "contentHash": "sha256:106211681d89db8fe4cd15ee17e61182b50974f23f78f92169f1f63ccd117e4b",
+      "sha": "b985a4d",
+      "contentHash": "sha256:d610e58a87c467ddce13d8b64b583da354290838f6f01917db3f489e141fcd12",
       "status": "active"
     },
     "paywalls": {
@@ -709,8 +709,8 @@
     "pricing": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/pricing",
-      "sha": "9d6d7ce",
-      "contentHash": "sha256:4321b82e93d1a362f861225441631eaa0c3a0a8461340594041a8a416d73a2d3",
+      "sha": "b985a4d",
+      "contentHash": "sha256:47592e0603676a564677b30af378f5d29fd6f7892721447dcf064c5675934f57",
       "status": "active"
     },
     "product-marketing": {
@@ -751,8 +751,8 @@
     "revops": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/revops",
-      "sha": "7f27586",
-      "contentHash": "sha256:18bb91f5346a0d0ad0ce24cba062b66886f7528183d33c29189caba171176fc7",
+      "sha": "b985a4d",
+      "contentHash": "sha256:a701e72d2705ac392a89a0e8aba36d25dcbaaf0edaae21584b139d2fe9c2b20b",
       "status": "active"
     },
     "sales-enablement": {
@@ -772,8 +772,8 @@
     "seo-audit": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/seo-audit",
-      "sha": "8fd2fca",
-      "contentHash": "sha256:d419a118fa3f5e61ee428497d73c12d6822bb6cb28ee0c5842494ede777c24c6",
+      "sha": "b985a4d",
+      "contentHash": "sha256:a816ff675c5841091b5e0197e66fd4a63c852d473a229bcff0d9b83a1d12451c",
       "status": "active"
     },
     "signup": {
@@ -800,8 +800,8 @@
     "social": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/social",
-      "sha": "8fd2fca",
-      "contentHash": "sha256:62c46e808ad9932758ac889fcc37c87e2bfa0ccfd4a3ff321e5ba819e16b44ba",
+      "sha": "b985a4d",
+      "contentHash": "sha256:7686c554fe5a42c76a3226f1c56d0cdae7079198c2b78dbb6934e39df06ce2f2",
       "status": "active"
     },
     "video": {
