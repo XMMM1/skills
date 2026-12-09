@@ -295,8 +295,8 @@
     "grilling": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/productivity/grilling",
-      "sha": "f72828b",
-      "contentHash": "sha256:6a8e87b2fae55583ddf66d5153d7e8459242b2b50cfc333a16ed2e5eff655956",
+      "sha": "1fffdf0",
+      "contentHash": "sha256:b97636c197d5c756bce6cf25303c078e0bab4ccdb32ccd29a65a14f814344cbb",
       "status": "active"
     },
     "handoff": {
@@ -464,15 +464,15 @@
     "ab-testing": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/ab-testing",
-      "sha": "9d6d7ce",
-      "contentHash": "sha256:68a440cc31f11b59dde3c5a86ef4af74d3cb944f81862c33ff92cf9ebe3c0fe7",
+      "sha": "911ac97",
+      "contentHash": "sha256:c118cbed71757268113a2d0d140005669afae4a6a8a70bb4e8d2923cbf7ea932",
       "status": "active"
     },
     "ad-creative": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/ad-creative",
-      "sha": "5b2b400",
-      "contentHash": "sha256:1c0b56f63656e2490439a6bcab71b882fb16e1dc5b90b01d6a700c4f2dc9e950",
+      "sha": "911ac97",
+      "contentHash": "sha256:99851ba0fc7b5d689dbabe4e4465eae6cdd867234ddf932e2c45302cf9a9736d",
       "status": "active"
     },
     "ads": {
@@ -492,8 +492,8 @@
     "analytics": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/analytics",
-      "sha": "b985a4d",
-      "contentHash": "sha256:badb09d8be2d9cad6443e7337814d5cf6f35fcd34ded5041f3728dce89ce3023",
+      "sha": "911ac97",
+      "contentHash": "sha256:ebdee05f3388317a922fb20a28837cdafc0cf98219058bfc5f1e8de47dffa541",
       "status": "active"
     },
     "aso": {
@@ -527,8 +527,8 @@
     "cold-email": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/cold-email",
-      "sha": "b985a4d",
-      "contentHash": "sha256:d5ffa4d1fb1c2ad7e07ea3da2ffb7b13141a4709447eceb1253ed1d1387c4d3f",
+      "sha": "911ac97",
+      "contentHash": "sha256:8cb40d87e958c2899e79a056798cbe547240d286bfa74d78b45b405b8dfef9bd",
       "status": "active"
     },
     "community-marketing": {
@@ -569,8 +569,8 @@
     "copywriting": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/copywriting",
-      "sha": "73573e9",
-      "contentHash": "sha256:d10a5a3279a43cef2ddb3a17c98f35e89f71b2e92be3f8c33f832d00ae5cc4ce",
+      "sha": "911ac97",
+      "contentHash": "sha256:69665e606f52d5004e1b1cebe3cc2af0604d85b53a378a0b0027bd37c6bc5a4e",
       "status": "active"
     },
     "cro": {
@@ -597,8 +597,8 @@
     "emails": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/emails",
-      "sha": "b985a4d",
-      "contentHash": "sha256:f48a007bc797f1c9861d7ec99e5e79f4537cee91ab0c3b9bc1fc871f4ff30424",
+      "sha": "911ac97",
+      "contentHash": "sha256:2b078da505a7597d45ae2d9023e44ce6f24e6ad7128ae84759dcad5d67a55a17",
       "status": "active"
     },
     "events": {
@@ -667,8 +667,8 @@
     "marketing-plan": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/marketing-plan",
-      "sha": "5b2b400",
-      "contentHash": "sha256:70ebc5e16944318a9b61a7d0a26b609e6b42afbb15e325ddfd490861fa6def3b",
+      "sha": "911ac97",
+      "contentHash": "sha256:afead53fb26c88839d4cdb4f68a2e2f3e9fe464c9ce075b4aa71d512a5a36710",
       "status": "active"
     },
     "marketing-psychology": {
@@ -730,15 +730,15 @@
     "prospecting": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/prospecting",
-      "sha": "8fd2fca",
-      "contentHash": "sha256:b3b6a76d4ab1c080351d644c390f39435477bfd65890724ac5f77ebb92fe3e9c",
+      "sha": "911ac97",
+      "contentHash": "sha256:d82d7b004c0392c0c58d35b45169a93617c4a6c61cccd7438e50394938db89fd",
       "status": "active"
     },
     "public-relations": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/public-relations",
-      "sha": "5b2b400",
-      "contentHash": "sha256:16760c14efc8e4b718855f3ccbc04d851ce6b55e3480a431a81642de00bbba3a",
+      "sha": "911ac97",
+      "contentHash": "sha256:299af6bbf4e0cd38e42b2f87c4a396e2b6a31f75ab9fec8d202f7731eeb89a92",
       "status": "active"
     },
     "referrals": {
@@ -793,8 +793,8 @@
     "sms": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/sms",
-      "sha": "5b2b400",
-      "contentHash": "sha256:446257593fff4c64dcc442cd8baf2960784c44f556c36e9322d12f3b7c7170eb",
+      "sha": "911ac97",
+      "contentHash": "sha256:f5472e3d3ec71d4b61a8b06f26055fe41480edb228c773e02f30d9bc2b5ef5f4",
       "status": "active"
     },
     "social": {
