@@ -76,8 +76,8 @@
     "ask-matt": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/ask-matt",
-      "sha": "f72828b",
-      "contentHash": "sha256:55630fe41d3dd70cfe341042d17b8eab7d169b94062c02ca2c857f93523f7394",
+      "sha": "de544d8",
+      "contentHash": "sha256:129e3c9ef5172dd2bd97e6b74258fcfa1a54feaea22bc9faaa100390c1d88144",
       "status": "active"
     },
     "code-review": {
