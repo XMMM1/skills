@@ -161,8 +161,8 @@
     "tdd": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/tdd",
-      "sha": "f3fc563",
-      "contentHash": "sha256:aaed5857190bc8088332725c9c8deecf560744f6f7ef0bdfccf4bdf3fe678c16",
+      "sha": "26fa27a",
+      "contentHash": "sha256:d095135f0e4e2ceb731cb101a5c95a2d7ebaeda1b131ee25d3c51276d7cbeec3",
       "status": "active"
     },
     "to-spec": {
@@ -464,57 +464,57 @@
     "ab-testing": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/ab-testing",
-      "sha": "911ac97",
-      "contentHash": "sha256:c118cbed71757268113a2d0d140005669afae4a6a8a70bb4e8d2923cbf7ea932",
+      "sha": "64d38bd",
+      "contentHash": "sha256:dc813b3a8da28e0cb9a2b2a091225653ac8d9547b47177135b16a5d112974c2c",
       "status": "active"
     },
     "ad-creative": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/ad-creative",
-      "sha": "911ac97",
-      "contentHash": "sha256:99851ba0fc7b5d689dbabe4e4465eae6cdd867234ddf932e2c45302cf9a9736d",
+      "sha": "64d38bd",
+      "contentHash": "sha256:e2d4fcf4fbc5e74869d3647057fba353e94060ea80aadb4d75578077d6c4f869",
       "status": "active"
     },
     "ads": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/ads",
-      "sha": "b985a4d",
-      "contentHash": "sha256:86706d38c940fcd4e00afbe63110ce9fd1e59f93d2ea2c6e8194289af376ed98",
+      "sha": "64d38bd",
+      "contentHash": "sha256:4b6c4bce2b792777f935af253675d562a5fc1b15c6488323d0bddc038d3b8445",
       "status": "active"
     },
     "ai-seo": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/ai-seo",
-      "sha": "b985a4d",
-      "contentHash": "sha256:6161ff2154bbfa57000ce3c4f844483f777fce0dd3743aae99e1c65f32cf964f",
+      "sha": "64d38bd",
+      "contentHash": "sha256:4f4a21c9786cba4d05dc8aba8fb600f7fa0934ccfe9caad0d444b75fbf8f04b8",
       "status": "active"
     },
     "analytics": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/analytics",
-      "sha": "911ac97",
-      "contentHash": "sha256:ebdee05f3388317a922fb20a28837cdafc0cf98219058bfc5f1e8de47dffa541",
+      "sha": "64d38bd",
+      "contentHash": "sha256:f966aeb9eec8c90833ffdd9df3a97c4ed563261a66b3cd36123f090c76aea1d0",
       "status": "active"
     },
     "aso": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/aso",
-      "sha": "8fd2fca",
-      "contentHash": "sha256:f88b4e5f108ad1e66b26be4a325f1db56aa2b8ac6a31f9422b266657ef44b249",
+      "sha": "64d38bd",
+      "contentHash": "sha256:026085feda3e6a38c3a785c23faeecab0340f1d63f24c4988e115f5148561806",
       "status": "active"
     },
     "attribution": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/attribution",
-      "sha": "b985a4d",
-      "contentHash": "sha256:b55b9e01b8e50aaeb7d24f8d6b5486523646d43987ee51d115dd4687ac7e3d6c",
+      "sha": "64d38bd",
+      "contentHash": "sha256:dbb79ba2996cc896c4880df64d6d3fbfeeab30debb1bd9d72a23e69914a49613",
       "status": "active"
     },
     "churn-prevention": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/churn-prevention",
-      "sha": "5b2b400",
-      "contentHash": "sha256:142267bc0575fdfe48d574eeba1aeba4cb4b15f13c75e7503ed85b0545a88e9f",
+      "sha": "64d38bd",
+      "contentHash": "sha256:9f079b0dd64b0e043d79d5690f4c685d7bdd858c2544e2d581bf845a70fc1574",
       "status": "active"
     },
     "co-marketing": {
@@ -527,8 +527,8 @@
     "cold-email": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/cold-email",
-      "sha": "911ac97",
-      "contentHash": "sha256:8cb40d87e958c2899e79a056798cbe547240d286bfa74d78b45b405b8dfef9bd",
+      "sha": "64d38bd",
+      "contentHash": "sha256:d31811f6db3321c4a10dce042d4ee08bd2db781ebb4948de45a9934813a6bed1",
       "status": "active"
     },
     "community-marketing": {
@@ -555,8 +555,8 @@
     "content-strategy": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/content-strategy",
-      "sha": "9d6d7ce",
-      "contentHash": "sha256:c60708a3a626b24c87fadde157908d6a77fd2668f0bb3a191c59bde78b764759",
+      "sha": "64d38bd",
+      "contentHash": "sha256:e1da9e876c5c4cda3c03813e09f52767d53f6574247e62bef22f973845cd32e9",
       "status": "active"
     },
     "copy-editing": {
@@ -576,8 +576,8 @@
     "cro": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/cro",
-      "sha": "9d6d7ce",
-      "contentHash": "sha256:d3d7b39889916d0525be544ce91a15baced1e89836bbf3fb6474b4b2f2acb99d",
+      "sha": "64d38bd",
+      "contentHash": "sha256:af94662b28a59421eb053065ceb050bb5a0e3e6ec0ae9c99b5867442b20dff78",
       "status": "active"
     },
     "customer-research": {
@@ -590,22 +590,22 @@
     "directory-submissions": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/directory-submissions",
-      "sha": "5b2b400",
-      "contentHash": "sha256:f0d34a2e13c3e6650d52ad330166f1a73f4432f6c4abadf496689777b07310e9",
+      "sha": "64d38bd",
+      "contentHash": "sha256:10019b648a45b157ac5d76b0cb35bf66e229522d5b472866b3686c96d93e0410",
       "status": "active"
     },
     "emails": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/emails",
-      "sha": "911ac97",
-      "contentHash": "sha256:2b078da505a7597d45ae2d9023e44ce6f24e6ad7128ae84759dcad5d67a55a17",
+      "sha": "64d38bd",
+      "contentHash": "sha256:bdbd18cde1bc9997112afdc979eaa4b7311e2a020970fdaf240ba12a9a9b2f7e",
       "status": "active"
     },
     "events": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/events",
-      "sha": "7f27586",
-      "contentHash": "sha256:d0b7f5040950016973a784acc23a05d65ca47405a68fb59acbb62b477fdaade1",
+      "sha": "64d38bd",
+      "contentHash": "sha256:924cf653072b03ff5c4d41f1f858fba6bd5e44551cee81f84cbb4472752fe575",
       "status": "active"
     },
     "free-tools": {
@@ -618,8 +618,8 @@
     "image": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/image",
-      "sha": "5b2b400",
-      "contentHash": "sha256:b656a61e653b1300d168252e8be83b8e224b3427139440f8a221044deda61e25",
+      "sha": "64d38bd",
+      "contentHash": "sha256:d666368fa328d06b79c77d2cbf2865e435c3b8950e0adb92d74bee4f98f3cb1f",
       "status": "active"
     },
     "influencer-marketing": {
@@ -667,8 +667,8 @@
     "marketing-plan": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/marketing-plan",
-      "sha": "911ac97",
-      "contentHash": "sha256:afead53fb26c88839d4cdb4f68a2e2f3e9fe464c9ce075b4aa71d512a5a36710",
+      "sha": "64d38bd",
+      "contentHash": "sha256:624d657d2142b78874f8f4b707102d0d4a72aae05994fe7a985afdfb74f53269",
       "status": "active"
     },
     "marketing-psychology": {
@@ -688,8 +688,8 @@
     "onboarding": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/onboarding",
-      "sha": "b985a4d",
-      "contentHash": "sha256:d610e58a87c467ddce13d8b64b583da354290838f6f01917db3f489e141fcd12",
+      "sha": "64d38bd",
+      "contentHash": "sha256:7ce5a4d8ec1b2d7f3dfba1842b7c52ad7896ce37ac6bd6cee44a2b4ba34d02c6",
       "status": "active"
     },
     "paywalls": {
@@ -716,8 +716,8 @@
     "product-marketing": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/product-marketing",
-      "sha": "9d6d7ce",
-      "contentHash": "sha256:da993fa90d6e6a65ebaf695fc1bbc1b3cbda4e0bd234050ab0a65894373c9df0",
+      "sha": "64d38bd",
+      "contentHash": "sha256:2a740debcbb82be85fd980670d10e75f59eaf994d7aec109d748a317f207b53d",
       "status": "active"
     },
     "programmatic-seo": {
@@ -744,15 +744,15 @@
     "referrals": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/referrals",
-      "sha": "5b2b400",
-      "contentHash": "sha256:5a26cd03445de310a612ae3fb7f73551e72dd1f947823fdf86d5dab50d04b351",
+      "sha": "64d38bd",
+      "contentHash": "sha256:931eddd27e16a661b3b18cf07be83dce73b8e1175bdaf4a55ce6114fd2432489",
       "status": "active"
     },
     "revops": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/revops",
-      "sha": "b985a4d",
-      "contentHash": "sha256:a701e72d2705ac392a89a0e8aba36d25dcbaaf0edaae21584b139d2fe9c2b20b",
+      "sha": "64d38bd",
+      "contentHash": "sha256:c008f80b31bb3e2662f6067aac936e2845722889569a1dde473956c4f9f8a5da",
       "status": "active"
     },
     "sales-enablement": {
@@ -772,15 +772,15 @@
     "seo-audit": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/seo-audit",
-      "sha": "b985a4d",
-      "contentHash": "sha256:a816ff675c5841091b5e0197e66fd4a63c852d473a229bcff0d9b83a1d12451c",
+      "sha": "64d38bd",
+      "contentHash": "sha256:05c36e6c2a55ea0eab9fd9972faa24419c2d471f0911e86f08acf7b9a1a16c88",
       "status": "active"
     },
     "signup": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/signup",
-      "sha": "9d6d7ce",
-      "contentHash": "sha256:a408455671d92fcb60720cf675bba8cc8c15635594080a81f583c7addbd47a5e",
+      "sha": "64d38bd",
+      "contentHash": "sha256:b6cc5907e9dc2542d3258e99845f2ae208a015acf80d805b72d1eb9faa44f194",
       "status": "active"
     },
     "site-architecture": {
@@ -800,22 +800,22 @@
     "social": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/social",
-      "sha": "b985a4d",
-      "contentHash": "sha256:7686c554fe5a42c76a3226f1c56d0cdae7079198c2b78dbb6934e39df06ce2f2",
+      "sha": "64d38bd",
+      "contentHash": "sha256:70c791bb81c1f9e191463cb0a6b369f3dc723b8c5f43da2fcbc58b99df853076",
       "status": "active"
     },
     "video": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/video",
-      "sha": "5b2b400",
-      "contentHash": "sha256:ad70e138351502aba457af4157949d4f2783b1384b442bb63cb158e47ca291c9",
+      "sha": "64d38bd",
+      "contentHash": "sha256:9af9ff59e19b01b2cb26e77801079c158b5b2a435c482450191c4b0e4aeaccbb",
       "status": "active"
     },
     "conversion-tracking": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/conversion-tracking",
-      "sha": "68882ca",
-      "contentHash": "sha256:8ed61e7947f632233cc07a61a52745afb45fd6ac69645520750e4867b1dab056",
+      "sha": "64d38bd",
+      "contentHash": "sha256:3e0d3aff136df9d0f308e913027f555e775f14ec5f0b41f5bb976eae56fa5b9c",
       "status": "active"
     },
     "link-building": {
@@ -828,8 +828,8 @@
     "reverse-engineer-marketing": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/reverse-engineer-marketing",
-      "sha": "5b2b400",
-      "contentHash": "sha256:6c83d898c44f293d7e415b9853f1eec650c7da415974d93b50dd4ae8b0d2852a",
+      "sha": "64d38bd",
+      "contentHash": "sha256:6822f0ae9bd349823e785f55c82f22242d1ff8addfa969568f6012160c823f03",
       "status": "active"
     },
     "software-factory": {
