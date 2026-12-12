@@ -154,8 +154,8 @@
     "setup-matt-pocock-skills": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/setup-matt-pocock-skills",
-      "sha": "b2fb441",
-      "contentHash": "sha256:d28f5994f80e129dfca644f27ba07bf02306a43c052fd5346d396b0951cae2fb",
+      "sha": "8497ce4",
+      "contentHash": "sha256:462bd90563dd8b9fe980587d75410f1b904f176e99d83b20b92cfd23e6a44b70",
       "status": "active"
     },
     "tdd": {
@@ -189,8 +189,8 @@
     "wayfinder": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/wayfinder",
-      "sha": "f72828b",
-      "contentHash": "sha256:7b8061b94727dc9bee27c754fc694ce3a704ad0d970bc61f7ad7d7d3df5273cb",
+      "sha": "8497ce4",
+      "contentHash": "sha256:ccd402e7e01e02d1e06fc2565b036c72ddb39d1b0e4d248f5f899f400063c618",
       "status": "active"
     },
     "batch-grill-me": {
@@ -324,8 +324,8 @@
     "brainstorming": {
       "upstream": "obra",
       "upstreamPath": "skills/brainstorming",
-      "sha": "22f0b46",
-      "contentHash": "sha256:85faa4ffd78a7bfcd5dbb8874d0d4384d691bdc617bb46e553226e7929d650da",
+      "sha": "522986d",
+      "contentHash": "sha256:126eefd7376564f0a01b79423aaae7941c12481df86a6310fd4ba3241e88e6c4",
       "status": "active"
     },
     "dispatching-parallel-agents": {
@@ -338,15 +338,15 @@
     "executing-plans": {
       "upstream": "obra",
       "upstreamPath": "skills/executing-plans",
-      "sha": "22f0b46",
-      "contentHash": "sha256:c9f9a0adcc5d1e849e6566d53eb9366af3940886a60ec8895f9fcbffd097520a",
+      "sha": "522986d",
+      "contentHash": "sha256:85e1d87341ab6b94b876503e8d056367f6627565e416aca4d3cab67bf33e1fd6",
       "status": "active"
     },
     "finishing-a-development-branch": {
       "upstream": "obra",
       "upstreamPath": "skills/finishing-a-development-branch",
-      "sha": "b36e082",
-      "contentHash": "sha256:1da9182001d887c0fb8c62aeee35c8f65b438b32a30b79104baedcca9e0ebef6",
+      "sha": "522986d",
+      "contentHash": "sha256:fe5f3d3ca3e5deb812b6561c99680e4767b89df4d153f948d0bdcb167cdc9158",
       "status": "active"
     },
     "receiving-code-review": {
@@ -359,22 +359,22 @@
     "requesting-code-review": {
       "upstream": "obra",
       "upstreamPath": "skills/requesting-code-review",
-      "sha": "bb92a77",
-      "contentHash": "sha256:da21da5cdf7894945c3990bdea317b1be4e2cf553831d22027558ca45a6cc45b",
+      "sha": "522986d",
+      "contentHash": "sha256:e117de36b2ec57bb3d5e06cd995636c3cb892cbe61b8e2b8bc6b4fca148c3109",
       "status": "active"
     },
     "subagent-driven-development": {
       "upstream": "obra",
       "upstreamPath": "skills/subagent-driven-development",
-      "sha": "22f0b46",
-      "contentHash": "sha256:9713cf416fcc816ea7eaada4bc7c65265c51149540af1e6037b4639b400a84a1",
+      "sha": "522986d",
+      "contentHash": "sha256:d567c128d5744761a0d4e4476ccdcf139f3d1ae3c1c9b8ca365743396ddb341a",
       "status": "active"
     },
     "systematic-debugging": {
       "upstream": "obra",
       "upstreamPath": "skills/systematic-debugging",
-      "sha": "22f0b46",
-      "contentHash": "sha256:abb55149483b9284d05d0082238dc4565a077b62fc4f40640632ad4aa3768436",
+      "sha": "522986d",
+      "contentHash": "sha256:67d4a0bc564ee975693f0436b553a2808b6c71e53e49b93624b9dfd26e3b6a8e",
       "status": "active"
     },
     "test-driven-development": {
@@ -387,8 +387,8 @@
     "using-git-worktrees": {
       "upstream": "obra",
       "upstreamPath": "skills/using-git-worktrees",
-      "sha": "3dcbd5c",
-      "contentHash": "sha256:98dc7da4ead1fe3c523c7ac314082f1f85114ad5e6ec39d4426b4a7f76ed9d0c",
+      "sha": "522986d",
+      "contentHash": "sha256:c6afd0747e4e8545ec718e60717a9d5f6397b9356fe333381610837891aae93a",
       "status": "active"
     },
     "verification-before-completion": {
@@ -401,15 +401,15 @@
     "writing-plans": {
       "upstream": "obra",
       "upstreamPath": "skills/writing-plans",
-      "sha": "8ca22db",
-      "contentHash": "sha256:3f5187129ffa42629e7b0e424f366b60200285f1b74de3701c33bb7d1d29afbe",
+      "sha": "522986d",
+      "contentHash": "sha256:1b0965b18d12c0d8aeb5e53c71dd42554a5de862c873384cb64fdcb6117840d1",
       "status": "active"
     },
     "writing-skills": {
       "upstream": "obra",
       "upstreamPath": "skills/writing-skills",
-      "sha": "2ce8aa1",
-      "contentHash": "sha256:8ac2dd4d5faeb2a0c305381da603a3a62630c80f6761abeabcc6f9b37daafd2b",
+      "sha": "522986d",
+      "contentHash": "sha256:a244b3b3866ef3b10856b4bea9f1157b980a7ab2a2d26e003e06a78b8628fac7",
       "status": "active"
     },
     "writing-for-agents": {
@@ -450,8 +450,8 @@
     "diagnosing-superpowers": {
       "upstream": "obra",
       "upstreamPath": "skills/diagnosing-superpowers",
-      "sha": "b739a8a",
-      "contentHash": "sha256:41d5660b88d14facf891305fc9d0edf6ceca4ce642679d449b7b03d64ad3471c",
+      "sha": "522986d",
+      "contentHash": "sha256:98f6e7a318eb3517a5112120c9a063277f0c707aa369348b8ef1c0cc6b759b64",
       "status": "active"
     },
     "chief-of-staff": {
