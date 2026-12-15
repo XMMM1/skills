@@ -110,7 +110,7 @@ New here? **[Quickstart](skills/matej/xmmm1-skills-quickstart/SKILL.md)** — wh
 | `schema` | coreyhaines31 | — | |
 | `seo-audit` | coreyhaines31 | — | |
 | `setup-matt-pocock-skills` | mattpocock | — | |
-| `setup-pre-commit` | mattpocock | — | |
+| `setup-pre-commit` | mattpocock | — | ⚠ deleted upstream |
 | `setup-ts-deep-modules` | mattpocock | — | |
 | `signup` | coreyhaines31 | — | |
 | `site-architecture` | coreyhaines31 | — | |
