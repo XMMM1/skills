@@ -20,7 +20,7 @@ New here? **[Quickstart](skills/matej/xmmm1-skills-quickstart/SKILL.md)** — wh
 
 | upstream | license | skills |
 | --- | --- | --- |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | 43 |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | 44 |
 | [obra/superpowers](https://github.com/obra/superpowers) | MIT | 14 |
 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | 53 |
 | _authored_ | MIT; copied files per NOTICE | 4 |
@@ -39,7 +39,7 @@ New here? **[Quickstart](skills/matej/xmmm1-skills-quickstart/SKILL.md)** — wh
 | `attribution` | coreyhaines31 | — | |
 | `batch-grill-me` | mattpocock | — | ⚠ deleted upstream |
 | `brainstorming` | obra | — | |
-| `chief-of-staff` | mattpocock | — | |
+| `chief-of-staff` | mattpocock | — | ⚠ deleted upstream |
 | `churn-prevention` | coreyhaines31 | — | |
 | `claude-handoff` | mattpocock | — | |
 | `co-marketing` | coreyhaines31 | — | |
@@ -60,6 +60,7 @@ New here? **[Quickstart](skills/matej/xmmm1-skills-quickstart/SKILL.md)** — wh
 | `directory-submissions` | coreyhaines31 | — | |
 | `dispatching-parallel-agents` | obra | — | |
 | `domain-modeling` | mattpocock | — | |
+| `ea` | mattpocock | — | |
 | `emails` | coreyhaines31 | — | |
 | `events` | coreyhaines31 | — | |
 | `executing-plans` | obra | — | |
