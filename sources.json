@@ -154,8 +154,8 @@
     "setup-matt-pocock-skills": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/setup-matt-pocock-skills",
-      "sha": "dc4eb4d",
-      "contentHash": "sha256:8e2da9e5fd79c9c986567ff8e80a07c03bdd8bc5e3e7ea39989e8e573f577071",
+      "sha": "0cf239c",
+      "contentHash": "sha256:d2a59d5e2f555b246cee1b52e51c1225c68a205e103a920551595e23c72fce23",
       "status": "active"
     },
     "tdd": {
