@@ -118,8 +118,8 @@
     "implement": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/implement",
-      "sha": "f72828b",
-      "contentHash": "sha256:fb858d14eb401efac90f593d7be4b75d2735e9233b0f1f3656058ad645b44d30",
+      "sha": "4cf254e",
+      "contentHash": "sha256:d694ebdba8796fc2a10ee45f40b05c226f69dc78565208a393700e9ed3d9a997",
       "status": "active"
     },
     "improve-codebase-architecture": {
@@ -460,7 +460,8 @@
       "upstreamPath": "skills/in-progress/chief-of-staff",
       "sha": "d653911",
       "contentHash": "sha256:5708c324fbebb399f1d8514a54aceabdfad6fbe92bedc07e96b2ae94f64b6924",
-      "status": "active"
+      "status": "deleted-upstream",
+      "deletedAt": "2026-12-16"
     },
     "ab-testing": {
       "upstream": "coreyhaines31",
@@ -845,6 +846,13 @@
       "upstreamPath": "skills/in-progress/perfect-docs",
       "sha": "adadb05",
       "contentHash": "sha256:0ced6a027e95522c3861e2cd02698aae543e471c25853c0af63775fb0d1bff30",
+      "status": "active"
+    },
+    "ea": {
+      "upstream": "mattpocock",
+      "upstreamPath": "skills/in-progress/ea",
+      "sha": "4cf254e",
+      "contentHash": "sha256:0b2433a2c6222fa311baacfb637ac9f9b8267c3b9ac7911bbce443ee096e0ff7",
       "status": "active"
     }
   },
