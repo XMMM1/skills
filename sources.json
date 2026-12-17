@@ -189,8 +189,8 @@
     "wayfinder": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/wayfinder",
-      "sha": "8497ce4",
-      "contentHash": "sha256:ccd402e7e01e02d1e06fc2565b036c72ddb39d1b0e4d248f5f899f400063c618",
+      "sha": "61703f8",
+      "contentHash": "sha256:94d55460887f2e560f7e0b51378ae5c76e5d7c5e55259be6bb89b9c43f87e708",
       "status": "active"
     },
     "batch-grill-me": {
