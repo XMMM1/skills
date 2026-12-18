@@ -480,8 +480,8 @@
     "ads": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/ads",
-      "sha": "64d38bd",
-      "contentHash": "sha256:4b6c4bce2b792777f935af253675d562a5fc1b15c6488323d0bddc038d3b8445",
+      "sha": "90606af",
+      "contentHash": "sha256:a3852d44ff51f44c418e0a74660d49ef21335c580780c1b745d25d9dc1d6e778",
       "status": "active"
     },
     "ai-seo": {
