@@ -154,8 +154,8 @@
     "setup-matt-pocock-skills": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/setup-matt-pocock-skills",
-      "sha": "0cf239c",
-      "contentHash": "sha256:d2a59d5e2f555b246cee1b52e51c1225c68a205e103a920551595e23c72fce23",
+      "sha": "6634aff",
+      "contentHash": "sha256:36c2186ab378a3fbda5994cefdf4f40a410f3c154a8b191a27375941d3bcbc7e",
       "status": "active"
     },
     "tdd": {
@@ -232,8 +232,8 @@
     "wizard": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/wizard",
-      "sha": "e4d08bb",
-      "contentHash": "sha256:ae00d1425731abe68c73a56396bbc0c7d29cf32c00700fdbdc3573704b5792df",
+      "sha": "6634aff",
+      "contentHash": "sha256:517e85cf9ff6a94ace0d51632f7be0cc7f0e2533ceb71d3dc08795dfde45d320",
       "status": "active"
     },
     "writing-beats": {
