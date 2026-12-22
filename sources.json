@@ -529,8 +529,8 @@
     "cold-email": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/cold-email",
-      "sha": "64d38bd",
-      "contentHash": "sha256:d31811f6db3321c4a10dce042d4ee08bd2db781ebb4948de45a9934813a6bed1",
+      "sha": "52e78c7",
+      "contentHash": "sha256:3e409c9fb7d2c6b7456c88ec758ec5a5d191befd5a6c031da389adb1a7c421dc",
       "status": "active"
     },
     "community-marketing": {
@@ -732,8 +732,8 @@
     "prospecting": {
       "upstream": "coreyhaines31",
       "upstreamPath": "skills/prospecting",
-      "sha": "911ac97",
-      "contentHash": "sha256:d82d7b004c0392c0c58d35b45169a93617c4a6c61cccd7438e50394938db89fd",
+      "sha": "52e78c7",
+      "contentHash": "sha256:b865bcd500ca2c766fa6708f9aa6fc032863fc25f393d7f39177147290380550",
       "status": "active"
     },
     "public-relations": {
