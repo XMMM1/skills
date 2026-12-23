@@ -104,8 +104,8 @@
     "domain-modeling": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/domain-modeling",
-      "sha": "f72828b",
-      "contentHash": "sha256:fd1f1e289ba7222efab2ba0ca75929021acc3fa403e81921bf3a0e97c436a6b8",
+      "sha": "9ea1c1c",
+      "contentHash": "sha256:dde3ca68c60d9d07cb3660e24e3eda34e9ea66947e77861eee0a2f3ead08187a",
       "status": "active"
     },
     "grill-with-docs": {
