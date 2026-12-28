@@ -118,15 +118,15 @@
     "implement": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/implement",
-      "sha": "4cf254e",
-      "contentHash": "sha256:d694ebdba8796fc2a10ee45f40b05c226f69dc78565208a393700e9ed3d9a997",
+      "sha": "a4351dd",
+      "contentHash": "sha256:0b34d6eb9d0b77bd8c8e12b13165425de76e07a7ff941a5d149d1c10bf81bcd2",
       "status": "active"
     },
     "improve-codebase-architecture": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/improve-codebase-architecture",
-      "sha": "665a2d0",
-      "contentHash": "sha256:00c852e8b40ce9a6cf9d7b91aab149a7c73c25ff1a01c0231dee957e1b8ccf4f",
+      "sha": "a4351dd",
+      "contentHash": "sha256:60400e28fa0046c99de7a78d6e520a29b7d6a122868a5fbd9aa148ef8b17fe05",
       "status": "active"
     },
     "prototype": {
