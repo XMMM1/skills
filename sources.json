@@ -90,8 +90,8 @@
     "codebase-design": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/codebase-design",
-      "sha": "a496f55",
-      "contentHash": "sha256:61f4936a45f334e894fe4c7e9b1bbaf509c1b451c2f8bddf91e563ac6ae82422",
+      "sha": "03e803c",
+      "contentHash": "sha256:34e2c9705100903e6f3ab901b53ca0f2c90a625bc9749425b26bdcf52d32e5c0",
       "status": "active"
     },
     "diagnosing-bugs": {
@@ -118,15 +118,15 @@
     "implement": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/implement",
-      "sha": "a4351dd",
-      "contentHash": "sha256:0b34d6eb9d0b77bd8c8e12b13165425de76e07a7ff941a5d149d1c10bf81bcd2",
+      "sha": "03e803c",
+      "contentHash": "sha256:ce6d13ba00b9b3a5fa761c77644636aeae3e06b7fa44c053e1aea7d2cd79c1fa",
       "status": "active"
     },
     "improve-codebase-architecture": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/improve-codebase-architecture",
-      "sha": "a4351dd",
-      "contentHash": "sha256:60400e28fa0046c99de7a78d6e520a29b7d6a122868a5fbd9aa148ef8b17fe05",
+      "sha": "03e803c",
+      "contentHash": "sha256:70cbe4ba74bc74866f992ba52ee3f312ab39921a3d83c27d061a34ec954c941d",
       "status": "active"
     },
     "prototype": {
@@ -154,8 +154,8 @@
     "setup-matt-pocock-skills": {
       "upstream": "mattpocock",
       "upstreamPath": "skills/engineering/setup-matt-pocock-skills",
-      "sha": "6634aff",
-      "contentHash": "sha256:36c2186ab378a3fbda5994cefdf4f40a410f3c154a8b191a27375941d3bcbc7e",
+      "sha": "03e803c",
+      "contentHash": "sha256:ec5048a802cc83d5a96c7c8aa0f06bccc5ec3bc31c56e0127c475ca52c3e31be",
       "status": "active"
     },
     "tdd": {
